@@ -1,0 +1,13 @@
+{
+  "TypeMappings": {
+    "Demo.Business.IService": ["Demo.Business.RealService"]
+  },
+  "Members": {
+    "M:Demo.Web.Unknown.Page_Load(System.Object,System.EventArgs)": [
+      "M:Demo.Business.ReflectionTarget.Run"
+    ]
+  },
+  "PreserveTypes": [],
+  "AssemblySources": {},
+  "PageFiles": {}
+}

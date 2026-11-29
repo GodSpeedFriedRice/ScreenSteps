@@ -1,0 +1,3 @@
+/* 外部CSSはデフォルトでは出力しない。 */
+@import "colors.css";
+.name { font-weight: bold; }
